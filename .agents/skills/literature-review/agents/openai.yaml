@@ -1,0 +1,13 @@
+interface:
+  display_name: "学术文献综述"
+  short_description: "确定综述目的与目录，构造知网检索式，筛选精读文献并撰写和审校综述"
+  default_prompt: "使用 $literature-review，根据我的研究主题或已有文献，从当前阶段接续综述设计、检索、写作或审校。"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
